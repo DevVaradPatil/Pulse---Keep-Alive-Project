@@ -1,26 +1,12 @@
 {
   "version": 1,
-  "lastRun": "2026-11-29T15:19:05.475Z",
+  "lastRun": "2026-11-29T21:18:58.049Z",
   "targets": {
     "spotify-clone": {
       "name": "spotify-clone",
       "type": "supabase",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:18.039Z",
-          "ok": true,
-          "ms": 801,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:07.850Z",
-          "ok": true,
-          "ms": 290,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:42.354Z",
           "ok": true,
@@ -1252,29 +1238,31 @@
           "ms": 1206,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:55.061Z",
+          "ok": true,
+          "ms": 1136,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 546,
+          "p95Ms": 801
+        }
+      ]
     },
     "think-tank-india": {
       "name": "think-tank-india",
       "type": "http",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:17.654Z",
-          "ok": true,
-          "ms": 1135,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:06.174Z",
-          "ok": true,
-          "ms": 1045,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:42.470Z",
           "ok": true,
@@ -2508,29 +2496,31 @@
           "ms": 1286,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:53.876Z",
+          "ok": true,
+          "ms": 1281,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 1090,
+          "p95Ms": 1135
+        }
+      ]
     },
     "resume-insights": {
       "name": "resume-insights",
       "type": "http",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:18.398Z",
-          "ok": true,
-          "ms": 1489,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:07.764Z",
-          "ok": true,
-          "ms": 1008,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:42.008Z",
           "ok": true,
@@ -3762,29 +3752,31 @@
           "ms": 1372,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:53.781Z",
+          "ok": true,
+          "ms": 1455,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 1249,
+          "p95Ms": 1489
+        }
+      ]
     },
     "civic-pulse": {
       "name": "civic-pulse",
       "type": "supabase",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:17.541Z",
-          "ok": true,
-          "ms": 1053,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:06.393Z",
-          "ok": true,
-          "ms": 650,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:40.829Z",
           "ok": true,
@@ -5016,28 +5008,31 @@
           "ms": 1323,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:53.917Z",
+          "ok": true,
+          "ms": 1246,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 852,
+          "p95Ms": 1053
+        }
+      ]
     },
     "snikrz-atlas-cluster": {
       "name": "snikrz-atlas-cluster",
       "type": "mongo",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:16.985Z",
-          "ok": false,
-          "ms": 0,
-          "a": 3,
-          "e": "The \"mongodb\" driver is not installed, but a target of type \"mongo\" is configured. (ERR_MODULE_NOT_FOUND: Cannot find package 'mongodb' imported from /home/runner/work/Pulse---Keep-Alive-Project/Pulse---Keep-Alive-Project/src/checks/mongo.…"
-        },
-        {
-          "t": "2026-08-31T16:20:06.218Z",
-          "ok": true,
-          "ms": 1682,
-          "a": 1
-        },
         {
           "t": "2026-08-31T21:22:42.360Z",
           "ok": true,
@@ -6093,29 +6088,30 @@
           "ok": true,
           "ms": 1343,
           "a": 1
+        },
+        {
+          "t": "2026-11-29T21:18:54.003Z",
+          "ok": true,
+          "ms": 1511,
+          "a": 1
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 1,
+          "uptime": 50,
+          "meanMs": 841,
+          "p95Ms": 1682
+        }
+      ]
     },
     "varaddev": {
       "name": "varaddev",
       "type": "http",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:18.779Z",
-          "ok": true,
-          "ms": 368,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:08.148Z",
-          "ok": true,
-          "ms": 214,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:43.018Z",
           "ok": true,
@@ -7347,29 +7343,31 @@
           "ms": 127,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:55.916Z",
+          "ok": true,
+          "ms": 105,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 291,
+          "p95Ms": 368
+        }
+      ]
     },
     "frontend-toolbox": {
       "name": "frontend-toolbox",
       "type": "http",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:19.079Z",
-          "ok": true,
-          "ms": 394,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:07.644Z",
-          "ok": true,
-          "ms": 318,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:44.583Z",
           "ok": true,
@@ -8601,29 +8599,31 @@
           "ms": 63,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:55.952Z",
+          "ok": true,
+          "ms": 45,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 356,
+          "p95Ms": 394
+        }
+      ]
     },
     "varadverse": {
       "name": "varadverse",
       "type": "http",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:20.378Z",
-          "ok": true,
-          "ms": 337,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:09.469Z",
-          "ok": true,
-          "ms": 352,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:43.649Z",
           "ok": true,
@@ -9855,29 +9855,31 @@
           "ms": 37,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:56.789Z",
+          "ok": true,
+          "ms": 40,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 345,
+          "p95Ms": 352
+        }
+      ]
     },
     "varad-dev-island": {
       "name": "varad-dev-island",
       "type": "http",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:21.029Z",
-          "ok": true,
-          "ms": 375,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:09.235Z",
-          "ok": true,
-          "ms": 346,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:44.749Z",
           "ok": true,
@@ -11109,29 +11111,31 @@
           "ms": 34,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:57.103Z",
+          "ok": true,
+          "ms": 58,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 361,
+          "p95Ms": 375
+        }
+      ]
     },
     "varadiitk": {
       "name": "varadiitk",
       "type": "http",
       "tier": "daily",
       "runs": [
-        {
-          "t": "2026-08-31T16:14:20.069Z",
-          "ok": true,
-          "ms": 344,
-          "a": 1,
-          "s": 200
-        },
-        {
-          "t": "2026-08-31T16:20:08.248Z",
-          "ok": true,
-          "ms": 359,
-          "a": 1,
-          "s": 200
-        },
         {
           "t": "2026-08-31T21:22:45.062Z",
           "ok": true,
@@ -12363,9 +12367,25 @@
           "ms": 105,
           "a": 1,
           "s": 200
+        },
+        {
+          "t": "2026-11-29T21:18:57.441Z",
+          "ok": true,
+          "ms": 106,
+          "a": 1,
+          "s": 200
         }
       ],
-      "months": []
+      "months": [
+        {
+          "m": "2026-08",
+          "total": 2,
+          "ok": 2,
+          "uptime": 100,
+          "meanMs": 352,
+          "p95Ms": 359
+        }
+      ]
     }
   }
 }
